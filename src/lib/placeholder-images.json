@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Lush green forest hero image",
+      "imageUrl": "https://picsum.photos/seed/hero/1200/600",
+      "imageHint": "forest canopy"
+    },
+    {
+      "id": "map-preview",
+      "description": "Stylized world map for biodiversity preview",
+      "imageUrl": "https://picsum.photos/seed/map/600/400",
+      "imageHint": "world map"
+    },
+    {
+      "id": "oak-leaf",
+      "description": "An oak leaf",
+      "imageUrl": "https://picsum.photos/seed/oak/400/300",
+      "imageHint": "oak leaf"
+    },
+    {
+      "id": "maple-leaf",
+      "description": "A maple leaf",
+      "imageUrl": "https://picsum.photos/seed/maple/400/300",
+      "imageHint": "maple leaf"
+    },
+    {
+      "id": "fern-leaf",
+      "description": "A fern leaf",
+      "imageUrl": "https://picsum.photos/seed/fern/400/300",
+      "imageHint": "fern leaf"
+    },
+    {
+      "id": "ginkgo-leaf",
+      "description": "A ginkgo leaf",
+      "imageUrl": "https://picsum.photos/seed/ginkgo/400/300",
+      "imageHint": "ginkgo leaf"
+    },
+    {
+      "id": "rose-leaf",
+      "description": "A rose leaf",
+      "imageUrl": "https://picsum.photos/seed/rose-leaf/400/300",
+      "imageHint": "rose leaf"
+    },
+    {
+      "id": "pine-leaf",
+      "description": "A pine leaf",
+      "imageUrl": "https://picsum.photos/seed/pine-leaf/400/300",
+      "imageHint": "pine leaf"
+    },
+    {
+      "id": "eucalyptus-leaf",
+      "description": "An eucalyptus leaf",
+      "imageUrl": "https://picsum.photos/seed/eucalyptus-leaf/400/300",
+      "imageHint": "eucalyptus leaf"
+    },
+    {
+      "id": "bamboo-leaf",
+      "description": "A bamboo leaf",
+      "imageUrl": "https://picsum.photos/seed/bamboo-leaf/400/300",
+      "imageHint": "bamboo leaf"
+    }
+  ]
 }
